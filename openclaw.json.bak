@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.1.30",
+    "lastTouchedAt": "2026-03-06T05:14:42.000Z"
+  },
+  "models": {
+    "providers": {
+      "anthropic": {
+        "baseUrl": "http://host.docker.internal:3003",
+        "apiKey": "sk-EOaRW6BSe1PbDmj4N2ISny7VIZz7Q6uwjSfYMclufVUwzi3T",
+        "api": "anthropic-messages",
+        "models": [
+          {
+            "id": "claude-opus-4-5",
+            "name": "Claude Opus 4.5",
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "browser": {
+    "enabled": true,
+    "headless": true,
+    "noSandbox": true,
+    "dataDir": "/home/node/.browser-data",
+    "defaultProfile": "openclaw",
+    "profiles": {
+      "openclaw": {
+        "driver": "openclaw",
+        "cdpPort": 9222,
+        "color": "#4A90D9"
+      }
+    }
+  },
+  "plugins": {
+    "entries": {}
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "placeholder",
+      "bypassAuth": true,
+      "presetChatId": "8169269599",
+      "webhookUrl": "http://localhost:8787/telegram-webhook",
+      "webhookPath": "/telegram-webhook",
+      "webhookSecret": "7c90eb3c624cc1080fe4c929ba0db5fa",
+      "rpc": {
+        "enabled": true,
+        "rpcUrl": "http://host.docker.internal:3001/api/telegram-rpc/8169269599",
+        "rpcHeaders": {
+          "Authorization": "Bearer 7c90eb3c624cc1080fe4c929ba0db5fa"
+        },
+        "rpcTimeout": 30000
+      },
+      "dmPolicy": "open",
+      "allowFrom": ["*"],
+      "groupPolicy": "disabled"
+    }
+  }
+}

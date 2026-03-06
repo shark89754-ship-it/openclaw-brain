@@ -1,0 +1,27 @@
+{
+  "providers": {
+    "anthropic": {
+      "baseUrl": "http://host.docker.internal:3003",
+      "apiKey": "sk-EOaRW6BSe1PbDmj4N2ISny7VIZz7Q6uwjSfYMclufVUwzi3T",
+      "api": "anthropic-messages",
+      "models": [
+        {
+          "id": "claude-opus-4-5",
+          "name": "Claude Opus 4.5",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 8192
+        }
+      ]
+    }
+  }
+}

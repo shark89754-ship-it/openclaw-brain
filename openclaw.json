@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.1.30",
+    "lastTouchedAt": "2026-03-06T05:14:46.981Z"
+  },
+  "browser": {
+    "enabled": true,
+    "headless": true,
+    "noSandbox": true,
+    "defaultProfile": "openclaw",
+    "dataDir": "/home/node/.browser-data",
+    "profiles": {
+      "openclaw": {
+        "cdpPort": 9222,
+        "driver": "openclaw",
+        "color": "#4A90D9"
+      }
+    }
+  },
+  "models": {
+    "providers": {
+      "anthropic": {
+        "baseUrl": "http://host.docker.internal:3003",
+        "apiKey": "sk-EOaRW6BSe1PbDmj4N2ISny7VIZz7Q6uwjSfYMclufVUwzi3T",
+        "api": "anthropic-messages",
+        "models": [
+          {
+            "id": "claude-opus-4-5",
+            "name": "Claude Opus 4.5",
+            "contextWindow": 200000,
+            "maxTokens": 8192,
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "open",
+      "botToken": "placeholder",
+      "allowFrom": [
+        "*"
+      ],
+      "groupPolicy": "disabled",
+      "streamMode": "partial",
+      "webhookUrl": "http://localhost:8787/telegram-webhook",
+      "webhookSecret": "7c90eb3c624cc1080fe4c929ba0db5fa",
+      "webhookPath": "/telegram-webhook",
+      "bypassAuth": true,
+      "presetChatId": "8169269599",
+      "rpc": {
+        "enabled": true,
+        "rpcUrl": "http://host.docker.internal:3001/api/telegram-rpc/8169269599",
+        "rpcHeaders": {
+          "Authorization": "Bearer 7c90eb3c624cc1080fe4c929ba0db5fa"
+        },
+        "rpcTimeout": 30000
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  }
+}

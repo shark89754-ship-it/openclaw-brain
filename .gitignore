@@ -1,0 +1,11 @@
+# Dependencies
+.pnpm-store/
+node_modules/
+
+# Session data (large)
+agents/main/sessions/
+agents/main/agent/sessions/
+
+# Logs
+*.log
+logs/

@@ -1,0 +1,34 @@
+{
+  "e023238755f547edb6f4abfa46b9d6cda3297cf2240a409423fc9bfafceb3a4d": {
+    "deviceId": "e023238755f547edb6f4abfa46b9d6cda3297cf2240a409423fc9bfafceb3a4d",
+    "publicKey": "SFOXSeDNePqZT7EGWIRAFj2yGTYoP3EkfSn-ajdEQI0",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "063f099d220542c4b22def13b408f8d0",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1771248244688,
+        "lastUsedAtMs": 1772770834807
+      }
+    },
+    "createdAtMs": 1771248244688,
+    "approvedAtMs": 1771248244688,
+    "displayName": "agent"
+  }
+}
